@@ -4,6 +4,9 @@
   - Covers the Finder interface, including file signatures (creator and type IDs)
 - [Inside Macintosh: More Macintosh Toolbox](https://developer.apple.com/library/archive/documentation/mac/pdf/MoreMacintoshToolbox.pdf)
   - Covers resources, including the file format for resource forks
+- [Technical Note TN1150: HFS Plus Volume Format](https://developer.apple.com/library/archive/technotes/tn/tn1150.html)
+  - Describes the on-disk format for HFS+ volumes
+  - Has some notes on character encodings
 
 ## File formats
 
