@@ -7,4 +7,7 @@
 
 ## File formats
 
+### BinHex
+
 - [BinHex 4.0 Definition - Peter N Lewis, Aug 1991.](https://files.stairways.com/other/binhex-40-specs-info.txt)
+- [RFC 1741 - MIME Content Type for BinHex Encoded Files](https://tools.ietf.org/html/rfc1741)
