@@ -1,9 +1,11 @@
 ## Official documentation
 
+- [Inside Macintosh: Imaging With QuickDraw](https://developer.apple.com/library/archive/documentation/mac/pdf/ImagingWithQuickDraw.pdf)
 - [Inside Macintosh: Macintosh Toolbox Essentials](https://developer.apple.com/library/archive/documentation/mac/pdf/MacintoshToolboxEssentials.pdf)
   - Covers the Finder interface, including file signatures (creator and type IDs)
 - [Inside Macintosh: More Macintosh Toolbox](https://developer.apple.com/library/archive/documentation/mac/pdf/MoreMacintoshToolbox.pdf)
   - Covers resources, including the file format for resource forks
+  - Covers some icons, but doesn't spell out resource format
 - [Technical Note TN1150: HFS Plus Volume Format](https://developer.apple.com/library/archive/technotes/tn/tn1150.html)
   - Describes the on-disk format for HFS+ volumes
   - Has some notes on character encodings
