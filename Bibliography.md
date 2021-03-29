@@ -7,6 +7,7 @@
 - [Inside Macintosh: More Macintosh Toolbox](https://developer.apple.com/library/archive/documentation/mac/pdf/MoreMacintoshToolbox.pdf)
   - Covers resources, including the file format for resource forks
   - Covers some icons, but doesn't spell out resource format
+- [Inside Macintosh: Text](https://developer.apple.com/library/archive/documentation/mac/pdf/Text.pdf)
 - [Technical Note TN1150: HFS Plus Volume Format](https://developer.apple.com/library/archive/technotes/tn/tn1150.html)
   - Describes the on-disk format for HFS+ volumes
   - Has some notes on character encodings
