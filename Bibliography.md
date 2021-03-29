@@ -1,6 +1,7 @@
 ## Official documentation
 
 - [Inside Macintosh: Imaging With QuickDraw](https://developer.apple.com/library/archive/documentation/mac/pdf/ImagingWithQuickDraw.pdf)
+  - Covers format for `ppat`, `clut`, and `cicn` resources
 - [Inside Macintosh: Macintosh Toolbox Essentials](https://developer.apple.com/library/archive/documentation/mac/pdf/MacintoshToolboxEssentials.pdf)
   - Covers the Finder interface, including file signatures (creator and type IDs)
 - [Inside Macintosh: More Macintosh Toolbox](https://developer.apple.com/library/archive/documentation/mac/pdf/MoreMacintoshToolbox.pdf)
