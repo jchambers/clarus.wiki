@@ -16,6 +16,11 @@
   - Describes the on-disk format for HFS+ volumes
   - Has some notes on character encodings
 
+## Third-party articles
+
+- [MacTech: Rez is Your Friend](http://preserve.mactech.com/articles/mactech/Vol.14/14.09/RezIsYourFriend/index.html)
+  - Calls out that a manual for Rez "…can be found in Appendix C of 'Building and Managing Programs in MPW.'" Just need to find a copy of that now.
+
 ## File formats
 
 ### BinHex
@@ -26,3 +31,9 @@
 ### MacBinary
 
 - [The MacBinary II Standard](https://files.stairways.com/other/macbinaryii-standard-info.txt)
+
+## To find
+
+- Formal docs for the Rez language
+- A description of the format of the various icon resources
+- A definition of the string table resource
