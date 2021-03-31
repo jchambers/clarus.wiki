@@ -12,9 +12,9 @@
   - [Chapter 1: Introduction to Sound on the Macintosh](https://developer.apple.com/library/archive/documentation/mac/pdf/Sound/Introduction_to_Sound.pdf)
   - [Chapter 2: Sound Manager](https://developer.apple.com/library/archive/documentation/mac/pdf/Sound/Sound_Manager.pdf)
 - [Inside Macintosh: Text](https://developer.apple.com/library/archive/documentation/mac/pdf/Text.pdf)
-- [Macintosh Programmer's Workship: Building and Managing Programs in MPW](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxtYWNpbnRvc2hwcm9ncmFtbWVyc3dvcmtzaG9wfGd4OjIwYWM3NjhjMGZhOWU4ZjQ)
-  - Via https://sites.google.com/site/macintoshprogrammersworkshop/files
-  - Appendix C describes the Rez language!
+- [Macintosh Programmer's Workshop manuals](https://sites.google.com/site/macintoshprogrammersworkshop/files) (mirror)
+  - [Building and Managing Programs in MPW](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxtYWNpbnRvc2hwcm9ncmFtbWVyc3dvcmtzaG9wfGd4OjIwYWM3NjhjMGZhOWU4ZjQ)
+    - Appendix C describes the Rez language!
 - [Technical Note TN1150: HFS Plus Volume Format](https://developer.apple.com/library/archive/technotes/tn/tn1150.html)
   - Describes the on-disk format for HFS+ volumes
   - Has some notes on character encodings
