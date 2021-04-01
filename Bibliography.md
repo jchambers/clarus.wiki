@@ -7,7 +7,7 @@
 - [Inside Macintosh: More Macintosh Toolbox](https://developer.apple.com/library/archive/documentation/mac/pdf/MoreMacintoshToolbox.pdf)
   - Covers resources, including the file format for resource forks
   - Covers some icons, but doesn't spell out resource format
-- [Inside Macintosh: Sound](https://developer.apple.com/library/archive/documentation/mac/Sound/Sound-2.html) (http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Sound/Sound-2.html)
+- [Inside Macintosh: Sound](https://developer.apple.com/library/archive/documentation/mac/Sound/Sound-2.html) ([mirror](http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Sound/Sound-2.html))
   - Would love to find a single PDF on Apple's site!
   - [Chapter 1: Introduction to Sound on the Macintosh](https://developer.apple.com/library/archive/documentation/mac/pdf/Sound/Introduction_to_Sound.pdf)
   - [Chapter 2: Sound Manager](https://developer.apple.com/library/archive/documentation/mac/pdf/Sound/Sound_Manager.pdf)
