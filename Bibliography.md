@@ -34,10 +34,3 @@
 ### MacBinary
 
 - [The MacBinary II Standard](https://files.stairways.com/other/macbinaryii-standard-info.txt)
-
-## To find
-
-- ~Formal docs for the Rez language~
-  - Rez resource type definitions
-- A description of the format of the various icon resources
-- A definition of the string table resource
