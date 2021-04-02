@@ -4,3 +4,4 @@ Useful starting points:
 
 - [[Bibliography]]
 - [[BinHex]]
+- [[Resources]] (as in Mac OS resource fork resources)
