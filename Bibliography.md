@@ -30,6 +30,8 @@
 
 - [BinHex 4.0 Definition - Peter N Lewis, Aug 1991.](https://files.stairways.com/other/binhex-40-specs-info.txt)
 - [RFC 1741 - MIME Content Type for BinHex Encoded Files](https://tools.ietf.org/html/rfc1741)
+- [RLE90](http://fileformats.archiveteam.org/wiki/RLE90) (evidently, this is A Thing?)
+- [BinHex - Just Solve the File Format Problem](http://fileformats.archiveteam.org/wiki/BinHex)
 
 ### MacBinary
 
