@@ -34,3 +34,14 @@
 ### MacBinary
 
 - [The MacBinary II Standard](https://files.stairways.com/other/macbinaryii-standard-info.txt)
+- [MacBinarySpecs from the  MacPaw/XADMaster wiki](https://github.com/MacPaw/XADMaster/wiki/MacBinarySpecs) (a copy of Dag Ågren's [original](https://code.google.com/archive/p/theunarchiver/) from Google Code); MacPaw acquired The Unarchiver in 2017
+
+### Stuffit
+
+- Various pages from the [MacPaw/XADMaster wiki](https://github.com/MacPaw/XADMaster/wiki) (a copy of Dag Ågren's [original](https://code.google.com/archive/p/theunarchiver/) from Google Code); MacPaw acquired The Unarchiver in 2017
+  - [StuffItFormat](https://github.com/MacPaw/XADMaster/wiki/StuffItFormat)
+  - [StuffIt5Format](https://github.com/MacPaw/XADMaster/wiki/StuffIt5Format)
+  - [StuffItSpecs](https://github.com/MacPaw/XADMaster/wiki/StuffItSpecs)
+  - [StuffItAlgorithm3](https://github.com/MacPaw/XADMaster/wiki/StuffItAlgorithm3)
+  - [StuffItAlgorithm13](https://github.com/MacPaw/XADMaster/wiki/StuffItAlgorithm13)
+  - [StuffItArsenicAlgorithm](https://github.com/MacPaw/XADMaster/wiki/StuffItArsenicAlgorithm)
